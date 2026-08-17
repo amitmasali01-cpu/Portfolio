@@ -1,0 +1,1317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <meta
+    name="description"
+    content="Amit U Masali — Engineering student, programmer and aspiring web developer."
+  />
+
+  <title>Amit U Masali | Portfolio</title>
+
+  <style>
+    :root {
+      --bg: #07070a;
+      --bg-soft: #0d0d12;
+      --card: rgba(255, 255, 255, 0.055);
+      --border: rgba(255, 255, 255, 0.1);
+      --text: #f5f5f7;
+      --muted: #a6a6b0;
+      --accent: #8b5cf6;
+      --accent-2: #22d3ee;
+      --glow: rgba(139, 92, 246, 0.25);
+      --max: 1120px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system,
+        BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+      background:
+        radial-gradient(
+          circle at 15% 15%,
+          rgba(139, 92, 246, 0.13),
+          transparent 30%
+        ),
+        radial-gradient(
+          circle at 85% 25%,
+          rgba(34, 211, 238, 0.08),
+          transparent 25%
+        ),
+        var(--bg);
+
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(92%, var(--max));
+      margin: auto;
+    }
+
+    /* ================= NAVBAR ================= */
+
+    nav {
+      position: fixed;
+      top: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+
+      width: min(92%, 900px);
+
+      z-index: 100;
+
+      padding: 12px 18px;
+
+      border: 1px solid var(--border);
+      border-radius: 999px;
+
+      background: rgba(10, 10, 14, 0.72);
+      backdrop-filter: blur(18px);
+
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.25);
+    }
+
+    .logo {
+      font-weight: 800;
+      letter-spacing: -0.5px;
+    }
+
+    .logo span {
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 22px;
+      list-style: none;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .nav-links a {
+      transition: 0.25s;
+    }
+
+    .nav-links a:hover {
+      color: white;
+    }
+
+    /* ================= HERO ================= */
+
+    .hero {
+      min-height: 100vh;
+
+      display: grid;
+      place-items: center;
+
+      position: relative;
+
+      padding: 120px 0 70px;
+    }
+
+    .hero::before {
+      content: "";
+
+      position: absolute;
+
+      width: 480px;
+      height: 480px;
+
+      border-radius: 50%;
+
+      background: var(--glow);
+
+      filter: blur(100px);
+
+      top: 15%;
+      left: 50%;
+
+      transform: translateX(-50%);
+
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+
+      text-align: center;
+
+      max-width: 850px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+
+      align-items: center;
+
+      gap: 8px;
+
+      padding: 7px 13px;
+
+      border: 1px solid var(--border);
+
+      background: var(--card);
+
+      border-radius: 999px;
+
+      color: #c9c9d1;
+
+      font-size: 0.85rem;
+
+      margin-bottom: 24px;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+
+      background: #34d399;
+
+      border-radius: 50%;
+
+      box-shadow: 0 0 12px #34d399;
+    }
+
+    h1 {
+      font-size: clamp(3.5rem, 9vw, 7.5rem);
+
+      line-height: 0.95;
+
+      letter-spacing: -6px;
+
+      margin-bottom: 24px;
+    }
+
+    h1 .gradient {
+      background: linear-gradient(
+        110deg,
+        #fff,
+        #a78bfa 45%,
+        #67e8f9
+      );
+
+      -webkit-background-clip: text;
+
+      color: transparent;
+    }
+
+    .hero p {
+      max-width: 680px;
+
+      margin: auto;
+
+      color: var(--muted);
+
+      font-size: 1.1rem;
+    }
+
+    .buttons {
+      display: flex;
+
+      justify-content: center;
+
+      gap: 12px;
+
+      margin-top: 34px;
+
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 12px 20px;
+
+      border-radius: 12px;
+
+      border: 1px solid var(--border);
+
+      transition: 0.25s;
+
+      font-weight: 650;
+
+      cursor: pointer;
+    }
+
+    .btn.primary {
+      background: white;
+
+      color: #09090b;
+    }
+
+    .btn.secondary {
+      background: var(--card);
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+    }
+
+    /* ================= GENERAL ================= */
+
+    section {
+      padding: 100px 0;
+    }
+
+    .section-label {
+      color: var(--accent-2);
+
+      text-transform: uppercase;
+
+      letter-spacing: 3px;
+
+      font-size: 0.72rem;
+
+      font-weight: 800;
+
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 5vw, 3.5rem);
+
+      letter-spacing: -2px;
+
+      margin-bottom: 45px;
+    }
+
+    /* ================= CARDS ================= */
+
+    .card {
+      border: 1px solid var(--border);
+
+      background: var(--card);
+
+      border-radius: 24px;
+
+      padding: 30px;
+
+      backdrop-filter: blur(12px);
+    }
+
+    /* ================= ABOUT ================= */
+
+    .about-grid {
+      display: grid;
+
+      grid-template-columns: 1.1fr 0.9fr;
+
+      gap: 22px;
+    }
+
+    .about-text {
+      color: var(--muted);
+
+      font-size: 1.05rem;
+    }
+
+    .about-text strong {
+      color: white;
+    }
+
+    .stats {
+      display: grid;
+
+      grid-template-columns: repeat(2, 1fr);
+
+      gap: 12px;
+    }
+
+    .stat {
+      padding: 22px;
+
+      border-radius: 18px;
+
+      background: rgba(255, 255, 255, 0.035);
+
+      border: 1px solid var(--border);
+    }
+
+    .stat b {
+      display: block;
+
+      font-size: 1.8rem;
+
+      margin-bottom: 4px;
+    }
+
+    .stat span {
+      color: var(--muted);
+
+      font-size: 0.9rem;
+    }
+
+    /* ================= SKILLS ================= */
+
+    .skills {
+      display: flex;
+
+      flex-wrap: wrap;
+
+      gap: 12px;
+    }
+
+    .skill {
+      padding: 12px 17px;
+
+      border: 1px solid var(--border);
+
+      background: var(--card);
+
+      border-radius: 999px;
+
+      color: #d7d7de;
+
+      transition: 0.25s;
+    }
+
+    .skill:hover {
+      border-color: rgba(139, 92, 246, 0.6);
+
+      transform: translateY(-3px);
+
+      background: rgba(139, 92, 246, 0.1);
+    }
+
+    /* ================= PROJECTS ================= */
+
+    .projects {
+      display: grid;
+
+      grid-template-columns: repeat(2, 1fr);
+
+      gap: 18px;
+    }
+
+    .project {
+      position: relative;
+
+      overflow: hidden;
+
+      min-height: 270px;
+
+      display: flex;
+
+      flex-direction: column;
+
+      justify-content: space-between;
+    }
+
+    .project::after {
+      content: "";
+
+      position: absolute;
+
+      width: 170px;
+      height: 170px;
+
+      border-radius: 50%;
+
+      background: var(--glow);
+
+      filter: blur(60px);
+
+      right: -70px;
+      top: -70px;
+
+      pointer-events: none;
+    }
+
+    .project-number {
+      color: #777782;
+
+      font-size: 0.8rem;
+
+      font-weight: 800;
+    }
+
+    .project h3 {
+      font-size: 1.45rem;
+
+      margin: 15px 0 8px;
+    }
+
+    .project p {
+      color: var(--muted);
+
+      font-size: 0.92rem;
+    }
+
+    .tags {
+      display: flex;
+
+      gap: 7px;
+
+      flex-wrap: wrap;
+
+      margin-top: 20px;
+    }
+
+    .tag {
+      font-size: 0.72rem;
+
+      padding: 5px 9px;
+
+      border-radius: 7px;
+
+      background: rgba(255, 255, 255, 0.07);
+
+      color: #c7c7cf;
+    }
+
+    /* ================= JOURNEY ================= */
+
+    .timeline {
+      position: relative;
+
+      max-width: 800px;
+    }
+
+    .timeline::before {
+      content: "";
+
+      position: absolute;
+
+      left: 8px;
+
+      top: 5px;
+
+      bottom: 5px;
+
+      width: 1px;
+
+      background: var(--border);
+    }
+
+    .timeline-item {
+      position: relative;
+
+      padding-left: 42px;
+
+      margin-bottom: 35px;
+    }
+
+    .timeline-item::before {
+      content: "";
+
+      position: absolute;
+
+      left: 3px;
+
+      top: 7px;
+
+      width: 11px;
+      height: 11px;
+
+      border-radius: 50%;
+
+      background: var(--accent);
+
+      box-shadow: 0 0 15px var(--accent);
+    }
+
+    .timeline-item small {
+      color: var(--accent-2);
+    }
+
+    .timeline-item h3 {
+      margin: 5px 0;
+    }
+
+    .timeline-item p {
+      color: var(--muted);
+    }
+
+    /* ================= CONTACT ================= */
+
+    .contact {
+      text-align: center;
+
+      padding: 85px 25px;
+    }
+
+    .contact h2 {
+      font-size: clamp(2.5rem, 7vw, 5rem);
+
+      letter-spacing: -4px;
+
+      line-height: 1;
+
+      margin-bottom: 20px;
+    }
+
+    .contact p {
+      color: var(--muted);
+
+      max-width: 560px;
+
+      margin: auto;
+    }
+
+    footer {
+      padding: 30px 0 45px;
+
+      color: #707079;
+
+      font-size: 0.82rem;
+
+      text-align: center;
+    }
+
+    /* ================= ANIMATION ================= */
+
+    .reveal {
+      opacity: 0;
+
+      transform: translateY(25px);
+
+      transition: 0.7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+
+      transform: translateY(0);
+    }
+
+    /* ================= MOBILE ================= */
+
+    @media (max-width: 800px) {
+      nav {
+        top: 10px;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      h1 {
+        letter-spacing: -3px;
+      }
+
+      .about-grid,
+      .projects {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 75px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ================= NAVIGATION ================= -->
+
+  <nav>
+
+    <a href="#home" class="logo">
+      Amit<span>.</span>
+    </a>
+
+    <ul class="nav-links">
+
+      <li>
+        <a href="#about">About</a>
+      </li>
+
+      <li>
+        <a href="#skills">Skills</a>
+      </li>
+
+      <li>
+        <a href="#projects">Projects</a>
+      </li>
+
+      <li>
+        <a href="#journey">Journey</a>
+      </li>
+
+      <li>
+        <a href="#contact">Contact</a>
+      </li>
+
+    </ul>
+
+  </nav>
+
+
+  <main>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero" id="home">
+
+      <div class="hero-content reveal">
+
+        <div class="eyebrow">
+
+          <span class="dot"></span>
+
+          Currently building & learning
+
+        </div>
+
+
+        <h1>
+
+          Hi, I'm
+          <span class="gradient">Amit.</span>
+
+        </h1>
+
+
+        <p>
+
+          Engineering student. C programmer. Problem solver.
+          Future web developer. Currently turning curiosity into code,
+          one project and one LeetCode problem at a time.
+
+        </p>
+
+
+        <div class="buttons">
+
+          <a
+            href="#projects"
+            class="btn primary"
+          >
+            View my work ↓
+          </a>
+
+
+          <a
+            href="#contact"
+            class="btn secondary"
+          >
+            Let's connect
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= ABOUT ================= -->
+
+    <section id="about">
+
+      <div class="container reveal">
+
+        <div class="section-label">
+          01 — About
+        </div>
+
+
+        <h2 class="section-title">
+
+          A student with a<br>
+          builder mindset.
+
+        </h2>
+
+
+        <div class="about-grid">
+
+
+          <div class="card about-text">
+
+            <p>
+
+              I'm an
+              <strong>engineering student at PES University</strong>,
+              currently in my second year and focused on becoming a stronger
+              programmer every day.
+
+            </p>
+
+
+            <br>
+
+
+            <p>
+
+              I've been working with
+              <strong>
+                C, data structures, operating systems,
+                computer networks and problem solving
+              </strong>.
+
+              Now I'm expanding into
+              <strong>web development</strong>
+              and learning how to turn ideas into things people can actually use.
+
+            </p>
+
+
+            <br>
+
+
+            <p>
+
+              I like learning by building — whether it's a C project,
+              a LeetCode problem, a website, or something completely random
+              that makes me say,
+
+              <strong>
+                "okay, let's figure this out."
+              </strong>
+
+            </p>
+
+          </div>
+
+
+          <div class="card">
+
+            <div class="stats">
+
+
+              <div class="stat">
+
+                <b>02</b>
+
+                <span>
+                  Year of Engineering
+                </span>
+
+              </div>
+
+
+              <div class="stat">
+
+                <b>C</b>
+
+                <span>
+                  Core language
+                </span>
+
+              </div>
+
+
+              <div class="stat">
+
+                <b>DSA</b>
+
+                <span>
+                  Current grind
+                </span>
+
+              </div>
+
+
+              <div class="stat">
+
+                <b>Web</b>
+
+                <span>
+                  Next adventure
+                </span>
+
+              </div>
+
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= SKILLS ================= -->
+
+    <section id="skills">
+
+      <div class="container reveal">
+
+        <div class="section-label">
+          02 — Skills
+        </div>
+
+
+        <h2 class="section-title">
+          Things I'm learning.
+        </h2>
+
+
+        <div class="skills">
+
+          <span class="skill">C Programming</span>
+
+          <span class="skill">Data Structures</span>
+
+          <span class="skill">Algorithms</span>
+
+          <span class="skill">Pointers</span>
+
+          <span class="skill">Linked Lists</span>
+
+          <span class="skill">File Handling</span>
+
+          <span class="skill">Operating Systems</span>
+
+          <span class="skill">Computer Networks</span>
+
+          <span class="skill">HTML</span>
+
+          <span class="skill">CSS</span>
+
+          <span class="skill">JavaScript — Learning</span>
+
+          <span class="skill">Git — Learning</span>
+
+          <span class="skill">Problem Solving</span>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= PROJECTS ================= -->
+
+    <section id="projects">
+
+      <div class="container reveal">
+
+        <div class="section-label">
+          03 — Projects
+        </div>
+
+
+        <h2 class="section-title">
+          Stuff I'm building.
+        </h2>
+
+
+        <div class="projects">
+
+
+          <!-- PROJECT 1 -->
+
+          <article class="card project">
+
+            <div>
+
+              <div class="project-number">
+                PROJECT 01
+              </div>
+
+
+              <h3>
+                DSA Visualizer
+              </h3>
+
+
+              <p>
+
+                An interactive website that visually demonstrates
+                algorithms like sorting, searching, linked lists,
+                stacks and queues.
+
+              </p>
+
+            </div>
+
+
+            <div class="tags">
+
+              <span class="tag">
+                HTML
+              </span>
+
+              <span class="tag">
+                CSS
+              </span>
+
+              <span class="tag">
+                JavaScript
+              </span>
+
+              <span class="tag">
+                DSA
+              </span>
+
+            </div>
+
+          </article>
+
+
+          <!-- PROJECT 2 -->
+
+          <article class="card project">
+
+            <div>
+
+              <div class="project-number">
+                PROJECT 02
+              </div>
+
+
+              <h3>
+                Student Productivity Dashboard
+              </h3>
+
+
+              <p>
+
+                A student-focused dashboard for managing tasks,
+                deadlines, study sessions and subject-wise progress.
+
+              </p>
+
+            </div>
+
+
+            <div class="tags">
+
+              <span class="tag">
+                HTML
+              </span>
+
+              <span class="tag">
+                CSS
+              </span>
+
+              <span class="tag">
+                JavaScript
+              </span>
+
+            </div>
+
+          </article>
+
+
+          <!-- PROJECT 3 -->
+
+          <article class="card project">
+
+            <div>
+
+              <div class="project-number">
+                PROJECT 03
+              </div>
+
+
+              <h3>
+                C Student Database
+              </h3>
+
+
+              <p>
+
+                A C-based student management system using structures,
+                file handling, searching, sorting and dynamic data.
+
+              </p>
+
+            </div>
+
+
+            <div class="tags">
+
+              <span class="tag">
+                C
+              </span>
+
+              <span class="tag">
+                Structures
+              </span>
+
+              <span class="tag">
+                File I/O
+              </span>
+
+              <span class="tag">
+                DSA
+              </span>
+
+            </div>
+
+          </article>
+
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= JOURNEY ================= -->
+
+    <section id="journey">
+
+      <div class="container reveal">
+
+        <div class="section-label">
+          04 — Journey
+        </div>
+
+
+        <h2 class="section-title">
+
+          Still just getting started.
+
+        </h2>
+
+
+        <div class="timeline">
+
+
+          <div class="timeline-item">
+
+            <small>
+              2025 → 2026
+            </small>
+
+
+            <h3>
+              First year of engineering
+            </h3>
+
+
+            <p>
+
+              Built a foundation in programming,
+              mathematics, engineering subjects and
+              the fundamentals of computer science.
+
+            </p>
+
+          </div>
+
+
+          <div class="timeline-item">
+
+            <small>
+              2026
+            </small>
+
+
+            <h3>
+              Second year — deeper into CS
+            </h3>
+
+
+            <p>
+
+              Diving deeper into C, linked lists, algorithms,
+              operating systems, networking and problem solving.
+
+            </p>
+
+          </div>
+
+
+          <div class="timeline-item">
+
+            <small>
+              NOW
+            </small>
+
+
+            <h3>
+              Web development grind
+            </h3>
+
+
+            <p>
+
+              Learning HTML, CSS and JavaScript while building
+              projects instead of only watching tutorials.
+
+            </p>
+
+          </div>
+
+
+          <div class="timeline-item">
+
+            <small>
+              NEXT
+            </small>
+
+
+            <h3>
+              Build. Break. Fix. Repeat.
+            </h3>
+
+
+            <p>
+
+              More projects, stronger DSA, better development skills
+              and eventually a portfolio full of things worth showing.
+
+            </p>
+
+          </div>
+
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= CONTACT ================= -->
+
+    <section id="contact">
+
+      <div class="container reveal">
+
+        <div class="card contact">
+
+
+          <div class="section-label">
+            05 — Contact
+          </div>
+
+
+          <h2>
+
+            Let's build<br>
+            something.
+
+          </h2>
+
+
+          <p>
+
+            Whether it's a project, collaboration, internship opportunity,
+            or just a good programming conversation — I'm always down to learn.
+
+          </p>
+
+
+          <div class="buttons">
+
+
+            <!-- EMAIL -->
+
+            <a
+              class="btn primary"
+              href="mailto:amitmasali01@gmail.com"
+            >
+              Email me
+            </a>
+
+
+            <!-- GITHUB -->
+
+            <a
+              class="btn secondary"
+              href="https://github.com/amitmasali01-cpu"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub ↗
+            </a>
+
+
+            <!-- LINKEDIN -->
+
+            <a
+              class="btn secondary"
+              href="https://www.linkedin.com/in/amit-u-masali-68b3a5381"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn ↗
+            </a>
+
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- ================= FOOTER ================= -->
+
+  <footer>
+
+    © 2026 Amit U Masali ·
+    Built with HTML, CSS & a lot of curiosity.
+
+  </footer>
+
+
+  <!-- ================= JAVASCRIPT ================= -->
+
+  <script>
+
+    const observer =
+      new IntersectionObserver(
+
+        entries => {
+
+          entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+
+              entry.target.classList.add("visible");
+
+            }
+
+          });
+
+        },
+
+        {
+          threshold: 0.12
+        }
+
+      );
+
+
+    document
+      .querySelectorAll(".reveal")
+      .forEach(element => {
+
+        observer.observe(element);
+
+      });
+
+  </script>
+
+</body>
+</html>
